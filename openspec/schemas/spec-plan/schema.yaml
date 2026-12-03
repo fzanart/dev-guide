@@ -1,4 +1,3 @@
-# Adapted from the codely-spec-plan schema of CodelyTV/agent-harness.
 name: spec-plan
 version: 1
 description: Lean specs → a single plan.md that is also the task list
