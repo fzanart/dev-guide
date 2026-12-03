@@ -33,4 +33,4 @@ Herramientas esperadas: Git, [uv](https://docs.astral.sh/uv/) + pytest (proyecto
 
 ## Esquema `spec-plan`
 
-Adaptado de `codely-spec-plan` de [CodelyTV/agent-harness](https://github.com/CodelyTV/agent-harness). Artefactos: `specs` (comportamiento observable, escenarios con valores concretos) y `plan` (objetivo, decisiones, fases verticales con contratos, tests y tareas).
+Artefactos: `specs` (comportamiento observable, escenarios con valores concretos) y `plan` (objetivo, decisiones, fases verticales con contratos, tests y tareas).
