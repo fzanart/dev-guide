@@ -1,6 +1,6 @@
 # Coding workflow
 
-Source: `github.com/fzanart/dev-guide`. The global `~/.claude/CLAUDE.md` tells Claude to fetch this file for coding work.
+Source: `github.com/fzanart/dev-guide`. A project opts in with a `Coding workflow: dev-guide` line in its `CLAUDE.md`, which tells Claude to fetch this file for coding work; a global SessionStart hook (`~/.claude/hooks/dev-guide-ask.sh`) asks once per project whether to add it.
 
 ## Small changes
 Skip OpenSpec, and say you are skipping it, when the change is trivial: a fix or tweak in one file with no new behaviour, a throwaway script, or a read-only question. Guardrails still apply.
@@ -10,7 +10,7 @@ If anything below is missing, propose the setup and wait for approval. Then star
 
 | Tool | Setup |
 |---|---|
-| Git | `git init`; `.gitignore` `.codegraph/`; ask: create GitHub repo (owner, visibility), link existing, or stay local |
+| Git | `git init`; `.gitignore` `.codegraph/` and `.claude/`; ask: create GitHub repo (owner, visibility), link existing, or stay local |
 | uv / pytest | Python project: `uv init name` (creates `src/`; add `tests/` by hand) unless I ask for `--lib` or `--no-package`; ask the Python version (default: latest stable), `uv python pin <version>`; `uv add --dev pytest` |
 | OpenSpec | `openspec init`; `gh repo clone fzanart/dev-guide /tmp/dev-guide -- --depth 1 && cp -r /tmp/dev-guide/openspec/schemas/spec-plan openspec/schemas/`; set `schema: spec-plan` in `openspec/config.yaml` |
 | CodeGraph | `codegraph init` |
